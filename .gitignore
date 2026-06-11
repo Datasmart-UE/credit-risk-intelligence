@@ -1,0 +1,25 @@
+# Entorno virtual
+venv/
+.env
+
+# Datos (no subir a GitHub — son grandes)
+data/raw/*.csv
+data/processed/*.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# R
+.Rhistory
+.RData
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.pkl
